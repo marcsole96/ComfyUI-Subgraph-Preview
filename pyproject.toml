@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-subgraph-preview"
+description = "Draws live sampler previews on subgraph nodes in the classic canvas renderer, so you can watch a generation without entering the subgraph."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/marcsole96/ComfyUI-Subgraph-Preview"
+
+[tool.comfy]
+PublisherId = "marcsole96"
+DisplayName = "ComfyUI-Subgraph-Preview"
