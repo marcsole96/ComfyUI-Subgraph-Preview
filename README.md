@@ -1,5 +1,9 @@
 # ComfyUI-Subgraph-Preview
 
+<p align="center">
+  <img src="examples/banner.png" width="400" alt="Live preview is back">
+</p>
+
 Shows sampler previews on subgraph nodes, so you don't have to open the
 subgraph to see what's going on.
 
@@ -12,9 +16,13 @@ is done.
 It's frontend only. No new nodes, no Python dependencies, nothing on the
 backend.
 
-<!-- Add a demo GIF at examples/demo.gif and uncomment this line:
-![Live preview on a subgraph node](examples/demo.gif)
--->
+## What it looks like
+
+The sampler is running inside the subgraph, and you can watch it from outside.
+
+<p align="center">
+  <img src="examples/demo.gif" width="260" alt="Live sampler preview drawn on a subgraph node">
+</p>
 
 ## Why it doesn't work by default
 
